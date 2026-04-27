@@ -1,0 +1,21 @@
+├── .vscode
+│   ├── extensions.json
+│   ├── launch.json
+│   ├── settings.json
+│   └── tasks.json
+├── http_trigger
+│   ├── __init__.py
+│   └── function.json
+├── process_queue
+│   ├── __init__.py
+│   └── function.json
+├── send_to_queue
+│   ├── __init__.py
+│   └── function.json
+├── .funcignore
+├── .gitignore
+├── generate_tree.py
+├── host.json
+├── local.settings.json
+├── requirements.txt
+└── tree.txt
